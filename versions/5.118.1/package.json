@@ -208,7 +208,7 @@
     "papaparse": "5.3.2",
     "path-match": "1.2.4",
     "probability-distributions": "0.9.1",
-    "probe-image-size": "7.2.3",
+    "probe-image-size": "7.4.0",
     "rss": "1.2.2",
     "sanitize-html": "2.18.1",
     "semver": "7.7.1",
